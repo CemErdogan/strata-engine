@@ -1,0 +1,7 @@
+strata-golden format=1 scene=swarm horizon=full
+seed=1 entities=10000 tick=600 hash=75f3d6846238a555
+seed=1 entities=10000 tick=3600 hash=2bbe9159fb357e07
+seed=2 entities=10000 tick=600 hash=075651e0ce8772fd
+seed=2 entities=10000 tick=3600 hash=1c26157dd5995504
+seed=3 entities=10000 tick=600 hash=47e9b1d9fc1974e6
+seed=3 entities=10000 tick=3600 hash=5da655d80a3525c3

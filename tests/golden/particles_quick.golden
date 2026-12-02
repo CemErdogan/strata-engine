@@ -1,0 +1,7 @@
+strata-golden format=1 scene=particles horizon=quick
+seed=1 entities=2000 tick=1 hash=879bd0f719e83017
+seed=1 entities=2000 tick=10 hash=a401f06e1517755d
+seed=1 entities=2000 tick=60 hash=8f794ec513d4ec49
+seed=2 entities=2000 tick=1 hash=a660be5961c6837a
+seed=2 entities=2000 tick=10 hash=6f0145962b06d8e7
+seed=2 entities=2000 tick=60 hash=d2469efb70c36cbb

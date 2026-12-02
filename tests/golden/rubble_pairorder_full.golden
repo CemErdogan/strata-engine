@@ -1,0 +1,7 @@
+strata-golden format=1 scene=rubble horizon=full
+seed=1 entities=3000 tick=600 hash=59630f01a1a06e29
+seed=1 entities=3000 tick=3600 hash=abeb3ec32668e58a
+seed=2 entities=3000 tick=600 hash=9420656e8c28a63f
+seed=2 entities=3000 tick=3600 hash=8390eafd77ca8667
+seed=3 entities=3000 tick=600 hash=8717af3febd76ab6
+seed=3 entities=3000 tick=3600 hash=42128300009c7e97

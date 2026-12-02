@@ -1,0 +1,4 @@
+#pragma once
+
+#cmakedefine01 STRATA_HAS_PARALLEL_STL
+#cmakedefine01 STRATA_HAS_STD_MOVE_ONLY_FUNCTION

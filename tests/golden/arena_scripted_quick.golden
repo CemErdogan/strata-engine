@@ -1,0 +1,7 @@
+strata-golden format=1 scene=arena_scripted horizon=quick
+seed=1 entities=2000 tick=1 hash=c8c46f4088d1dcee
+seed=1 entities=2000 tick=10 hash=3b6122d7d036a4d2
+seed=1 entities=2000 tick=60 hash=fed0da39675b57eb
+seed=2 entities=2000 tick=1 hash=29e4714e45a82846
+seed=2 entities=2000 tick=10 hash=fbca2ef877b8b5eb
+seed=2 entities=2000 tick=60 hash=303fc266e490f66b

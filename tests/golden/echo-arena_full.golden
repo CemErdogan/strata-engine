@@ -1,0 +1,7 @@
+strata-golden format=1 scene=echo-arena horizon=full
+seed=1 entities=2 tick=600 hash=d52fdedb55469cd2
+seed=1 entities=2 tick=3600 hash=2fdebf553ebc53eb
+seed=2 entities=2 tick=600 hash=2f7545f1ff69bf92
+seed=2 entities=2 tick=3600 hash=2786d51b451e4b63
+seed=3 entities=2 tick=600 hash=9697f949a17e90c3
+seed=3 entities=2 tick=3600 hash=75dffb59568fa1ce

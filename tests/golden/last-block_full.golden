@@ -1,0 +1,7 @@
+strata-golden format=1 scene=last-block horizon=full
+seed=1 entities=0 tick=600 hash=2012651b0df5777d
+seed=1 entities=0 tick=3600 hash=284f620e7da3f5b7
+seed=2 entities=0 tick=600 hash=df17bf359ad86243
+seed=2 entities=0 tick=3600 hash=cbdbed777f20ea20
+seed=3 entities=0 tick=600 hash=0dd38d5f22358bd8
+seed=3 entities=0 tick=3600 hash=0dae07f0b4b99ea7

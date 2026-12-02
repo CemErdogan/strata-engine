@@ -1,0 +1,10 @@
+build/
+out/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+imgui.ini
+results/raw/
+results/archive/
+*.log

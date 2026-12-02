@@ -1,0 +1,7 @@
+strata-golden format=1 scene=echo-arena horizon=quick
+seed=1 entities=2000 tick=1 hash=bb5327c4f4042aff
+seed=1 entities=2000 tick=10 hash=2d8ccdaea8570395
+seed=1 entities=2000 tick=60 hash=90bf6cd4570a680c
+seed=2 entities=2000 tick=1 hash=e0fff018098a0bf1
+seed=2 entities=2000 tick=10 hash=5d23b8a8ed8e4ce4
+seed=2 entities=2000 tick=60 hash=f89da9b706e92bfa

@@ -1,0 +1,7 @@
+add_subdirectory(core)
+add_subdirectory(jobs)
+add_subdirectory(ecs)
+add_subdirectory(sim)
+add_subdirectory(net)
+add_subdirectory(render)
+add_subdirectory(studio)

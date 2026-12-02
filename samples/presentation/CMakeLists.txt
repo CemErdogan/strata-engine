@@ -1,0 +1,1 @@
+strata_add_module(samples_ui SOURCES src/hud_style.cpp src/scene_hooks.cpp src/swarm_garden_hooks.cpp src/rubble_towers_hooks.cpp src/echo_arena_hooks.cpp src/last_block_hooks.cpp src/arena_hooks.cpp PUBLIC_DEPS strata::samples strata::studio)

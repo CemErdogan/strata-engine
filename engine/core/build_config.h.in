@@ -1,0 +1,27 @@
+#pragma once
+
+#include <array>
+#include <string_view>
+
+namespace strata::core::build_config {
+
+struct Pin {
+    std::string_view name;
+    std::string_view tag;
+    std::string_view commit;
+};
+
+inline constexpr std::string_view compiler_id = "@CMAKE_CXX_COMPILER_ID@";
+inline constexpr std::string_view compiler_version = "@CMAKE_CXX_COMPILER_VERSION@";
+inline constexpr std::string_view build_type = "@STRATA_INFO_BUILD_TYPE@";
+inline constexpr std::string_view compile_flags = "@STRATA_INFO_COMPILE_FLAGS@";
+inline constexpr std::string_view engine_module_flags = "@STRATA_INFO_ENGINE_FLAGS@";
+inline constexpr std::string_view sanitizer = "@STRATA_SANITIZER@";
+inline constexpr bool ordered_merge = @STRATA_INFO_ORDERED_MERGE@;
+inline constexpr bool cell_contact_order = @STRATA_INFO_CELL_CONTACT_ORDER@;
+
+inline constexpr std::array<Pin, @STRATA_INFO_PIN_COUNT@> pins = {{
+@STRATA_INFO_PIN_ROWS@
+}};
+
+}
